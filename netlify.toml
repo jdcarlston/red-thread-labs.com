@@ -71,3 +71,10 @@
   to = "/library/about/"
   status = 301
   force = true
+
+# Tell Bing and other IndexNow search engines about new or changed pages after each production deploy.
+[[plugins]]
+  package = "./netlify-plugins/indexnow"
+  [plugins.inputs]
+    key = "ee57f855a2594b7513310599f2903ef0"
+    host = "www.red-thread-labs.com"

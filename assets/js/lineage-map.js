@@ -50,6 +50,46 @@
     return t;
   }
 
+  // ---------- keeping labels readable ----------
+  // Labels are placed around the ring first. Where a label would run into a label already placed,
+  // or sit on top of another page's dot, it slides outward along its own spoke, a few pixels at a
+  // time, until it is clear. Labels that are already clear never move.
+  function untangleLabels(points) {
+    const PAD = 6, STEP = 8, TRIES = 14;
+    const dots = points.map((p) => ({ x: p.x, y: p.y, r: (p.dotR || 20) + 6 }));
+    const placed = [];
+    const hits = (a, b) => a.x < b.x + b.w + PAD && b.x < a.x + a.w + PAD && a.y < b.y + b.h + PAD && b.y < a.y + a.h + PAD;
+    const onDot = (a, d) => {
+      const nx = Math.max(a.x, Math.min(d.x, a.x + a.w)), ny = Math.max(a.y, Math.min(d.y, a.y + a.h));
+      return (nx - d.x) ** 2 + (ny - d.y) ** 2 < d.r ** 2;
+    };
+    points.forEach((p, i) => {
+      const b = p.label.getBBox();
+      let dx = 0, dy = 0;
+      const box = () => ({ x: b.x + dx, y: b.y + dy, w: b.width, h: b.height });
+      const blocked = () => placed.some((q) => hits(box(), q)) || dots.some((d, j) => j !== i && onDot(box(), d));
+      for (let k = 0; k < TRIES && blocked(); k++) { dx += STEP * p.cos; dy += STEP * p.sin; }
+      if (dx || dy) {
+        p.label.setAttribute("transform", `translate(${dx.toFixed(1)} ${dy.toFixed(1)})`);
+        // A thin leader line ties a moved label back to its dot.
+        const a = box(), r = (p.dotR || 12) + 2;
+        const nx = Math.max(a.x, Math.min(p.x, a.x + a.w)), ny = Math.max(a.y, Math.min(p.y, a.y + a.h));
+        const len = Math.hypot(nx - p.x, ny - p.y) || 1;
+        p.label.before(el("line", { x1: p.x + ((nx - p.x) / len) * r, y1: p.y + ((ny - p.y) / len) * r,
+          x2: nx - ((nx - p.x) / len) * 4, y2: ny - ((ny - p.y) / len) * 4, class: "lm-leader" }));
+      }
+      placed.push(box());
+    });
+  }
+
+  // Grow the drawing's frame so labels pushed outward are never cut off at the edges.
+  function fitToContent() {
+    const b = svg.getBBox(), M = 16;
+    const x0 = Math.min(0, b.x - M), y0 = Math.min(0, b.y - M);
+    const x1 = Math.max(SIZE, b.x + b.width + M), y1 = Math.max(SIZE, b.y + b.height + M);
+    svg.setAttribute("viewBox", `${x0} ${y0} ${x1 - x0} ${y1 - y0}`);
+  }
+
   // ---------- the data, indexed ----------
   const bySlug = Object.fromEntries(data.entries.map((e) => [e.slug, e]));
   const byCluster = Object.fromEntries(data.clusters.map((c) => [c.id, c]));
@@ -120,16 +160,20 @@
         "aria-label": `${cl.title}, ${members(cl.id).length} pages` });
       g.append(el("circle", { cx: p.x, cy: p.y, r: p.r }));
       g.append(el("text", { x: p.x, y: p.y, dy: "0.35em", "text-anchor": "middle", class: "lm-bubble__count" }, members(cl.id).length));
-      // label centred under the bubble (above it for the top one), so it never runs off the side
+      // label just outside the bubble, on the far side from the centre, so bubbles never cover it
+      const cos = Math.cos((p.a * Math.PI) / 180), sin = Math.sin((p.a * Math.PI) / 180);
+      const anchor = cos > 0.3 ? "start" : cos < -0.3 ? "end" : "middle";
       const lines2 = wrap(cl.short || cl.title, small() ? 10 : 14);
-      const above = p.a < -60 && p.a > -120;
-      const ly = above ? p.y - p.r - 12 - (lines2.length - 1) * fs * 1.2 - fs * 0.35 : p.y + p.r + 14 + fs * 0.6;
-      const t = el("text", { x: p.x, y: ly, "text-anchor": "middle", class: "lm-bubble__label", "font-size": fs });
-      lines2.forEach((l, i) => t.append(el("tspan", { x: p.x, dy: i === 0 ? "0.35em" : "1.2em" }, l)));
+      const off = p.r + 14;
+      const shiftY = anchor === "middle" ? (sin < 0 ? -1 : 1) * (lines2.length * fs * 0.55) : 0;
+      const t = label(p.x + off * cos, p.y + off * sin + shiftY, lines2, { "text-anchor": anchor, class: "lm-bubble__label", "font-size": fs });
       g.append(t);
       svg.append(g);
+      Object.assign(p, { label: t, cos, sin, dotR: p.r });
     });
 
+    untangleLabels(data.clusters.map((cl) => pos[cl.id]));
+    fitToContent();
     showOverviewPanel();
   }
 
@@ -173,18 +217,14 @@
     const cl = byCluster[id];
     const list = members(id);
     const n = list.length;
-    const R = n > 12 ? 300 : 270;
+    const R = n > 16 ? 320 : n > 12 ? 300 : 270;
     const fs = small() ? 27 : 19;
     const maxChars = small() ? 13 : 18;
     const pos = {};
-    // In a big cluster (more than 16 pages), near the top and bottom of the ring, where labels sit side
-    // by side, every other label sits a little further out so neighbours don't run into each other.
-    const zigzag = n > 16;
     list.forEach((e, i) => {
       const a = -90 + (360 / n) * i;
       const [x, y] = polar(R, a);
-      const nearTopOrBottom = Math.abs(Math.sin((a * Math.PI) / 180)) > 0.55;
-      pos[e.slug] = { x, y, a, far: zigzag && i % 2 === 1 && nearTopOrBottom };
+      pos[e.slug] = { x, y, a };
     });
 
     // links between pages in this cluster
@@ -213,14 +253,19 @@
       g.append(el("circle", { cx: p.x, cy: p.y, r: 12 + Math.min(neighbours[e.slug].size, 10) * 1.2 }));
       if (others) g.append(el("circle", { cx: p.x, cy: p.y, r: 5, class: "lm-node__out" }));
       const cos = Math.cos((p.a * Math.PI) / 180), sin = Math.sin((p.a * Math.PI) / 180);
-      const off = 28 + Math.min(neighbours[e.slug].size, 10) * 1.2 + (p.far ? 44 : 0);
+      const off = 28 + Math.min(neighbours[e.slug].size, 10) * 1.2;
       const lx = p.x + off * cos, ly = p.y + off * sin;
       const anchor = cos > 0.12 ? "start" : cos < -0.12 ? "end" : "middle";
       const lines2 = wrap(e.title, anchor === "middle" ? 14 : maxChars);
       const shiftY = anchor === "middle" ? (sin < 0 ? -1 : 1) * (lines2.length * fs * 0.55) : 0;
-      g.append(label(lx, ly + shiftY, lines2, { "text-anchor": anchor, "font-size": fs }));
+      const t = label(lx, ly + shiftY, lines2, { "text-anchor": anchor, "font-size": fs });
+      g.append(t);
       svg.append(g);
+      p.label = t; p.cos = cos; p.sin = sin;
     });
+
+    untangleLabels(list.map((e) => pos[e.slug]));
+    fitToContent();
 
     if (selected) showEntry(selected); else showClusterPanel(id);
   }

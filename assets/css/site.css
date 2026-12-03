@@ -707,6 +707,7 @@ body.menu-open { overflow: hidden; }
 .lineage-map__svg text { font-family: var(--font-sans); fill: var(--ink); }
 .lm-spoke { stroke: var(--coral); stroke-width: 5; stroke-opacity: .5; stroke-linecap: round; }
 .lm-spoke--thin { stroke-width: 1.5; stroke-opacity: .35; }
+.lm-leader { stroke: var(--coral); stroke-width: 1.2; stroke-opacity: .6; stroke-dasharray: 2 3; }
 .lm-xlink { fill: none; stroke: var(--oxblood); stroke-opacity: .12; stroke-linecap: round; transition: stroke-opacity .15s; }
 .lm-xlink.is-on { stroke-opacity: .55; }
 .lm-hub circle { fill: var(--ink); stroke: var(--coral); stroke-width: 4; }
@@ -839,6 +840,7 @@ body.menu-open { overflow: hidden; }
 .reading .lm-panel__links a, .reading .lm-panel__links button { text-decoration-color: rgba(255, 119, 119, 0.4); }
 /* The Research Library map on the dark: a dark hub ringed in coral, dark people-dots ringed in rose, rose cross-links. */
 .reading .lm-hub circle { fill: var(--oxblood-deep); }
+.reading .lm-column__title { fill: var(--coral) !important; }
 .reading .lm-node circle { fill: var(--oxblood-deep); stroke: var(--rose); }
 .reading .lm-node:hover circle:first-child, .reading .lm-node:focus-visible circle:first-child { fill: var(--oxblood); }
 .reading .lm-xlink { stroke: var(--rose); }

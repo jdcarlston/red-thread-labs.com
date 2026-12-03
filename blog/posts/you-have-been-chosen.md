@@ -260,4 +260,5 @@ I am allowed to constantly rewrite the narrative I hold around who I am based on
 - [Inclusion of the Other in Self](https://sparqtools.org/mobility-measure/inclusion-of-other-in-the-self-ios-scale/)
 - [What is Flow?](https://www.parentcorticalmass.com/2011/06/what-is-flow.html)
 - [Consent: Betty Martin](https://www.katierittenberry.com/resources/consent-betty-martin)
+- In the Library: [Betty Martin and the Wheel of Consent](/library/betty-martin/), [Arthur Aron on including the other in the self](/library/arthur-aron/), [David Schnarch on holding onto yourself](/library/david-schnarch/)
 - [Truth-o-Meter, Sally Kelso](https://sallyannkelso.com/)

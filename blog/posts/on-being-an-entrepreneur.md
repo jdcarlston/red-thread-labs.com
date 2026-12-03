@@ -41,3 +41,5 @@ For me to do that I must live and love from that place and keep my priorities, m
 
 ![A laptop resting on an unmade bed beside a red blanket, in a sunlit bedroom with a vintage dresser and mirror.]({{ "img/blog/on-being-an-entrepreneur/01-1-5FygATYFfYSUlBydMM7X5w.jpeg" | media }})
 *Taking time to feel and reflect.*
+
+**More on feelings as data, in the Library:** [Interoception, with Bud Craig](/library/bud-craig/), [The feeling body, with Antonio Damasio](/library/antonio-damasio/) and [Constructed emotion, with Lisa Feldman Barrett](/library/lisa-feldman-barrett/).
