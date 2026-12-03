@@ -1,6 +1,7 @@
 ---
 title: "On Being An Entrepreneur"
 dek: "Foundations: Where Data and Feelings Collide"
+description: "A night of founder tasks pulled me out of my body and out of the room. On treating feelings as data, and keeping presence ahead of the to-do list."
 date: 2026-05-19
 medium_url: https://medium.com/@rozmadder/on-being-an-entrepreneur-47f47f1de487
 permalink: /blog/on-being-an-entrepreneur/

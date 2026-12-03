@@ -8,7 +8,8 @@ pagination:
 permalink: "/library/{{ entry.slug }}/"
 eleventyComputed:
   title: "{{ entry.title }}"
-  description: "{{ entry.title }}. {{ entry.tagline | striptags }} From the Research Library behind Red Thread Labs’ Practice Labs."
+  # Search engines show about 160 characters, so the closing line is added only when it fits.
+  description: "{% set d = entry.title + '. ' + (entry.tagline | striptags) %}{{ d }}{% if d.length < 95 %} From the Research Library behind Red Thread Labs’ Practice Labs.{% endif %}"
 kicker: Research Library
 kickerLink: /library/about/
 ---

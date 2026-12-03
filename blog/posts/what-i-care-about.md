@@ -1,6 +1,7 @@
 ---
 title: "What I Care About"
 dek: "The Red Thread: Underlying Values and Motivations"
+description: "The values under Red Thread Labs: love as extending yourself for someone's growth, after bell hooks, M. Scott Peck and Thomas Aquinas, and why the work is practice."
 date: 2026-05-14
 medium_url: https://medium.com/@rozmadder/what-i-care-about-a32869755e66
 permalink: /blog/what-i-care-about/

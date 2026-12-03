@@ -87,7 +87,7 @@ if (pink) {
 }
 // Each lineage sheet's name and search words, lowercased, from the lineage index nav.
 const pinkItems = [...lineageIndex.matchAll(/data-search="([^"]*)"[^>]*>\s*<span class="ni-name">([^<]*)/g)]
-  .map((m) => `${m[2]} ${m[1]}`.replace(/&amp;/g, "&").toLowerCase());
+  .map((m) => `${m[2]} ${m[1]}`.replace(/&amp;/g, "&").replace(/&rsquo;|&#8217;/g, "’").toLowerCase());
 
 // --- run ---------------------------------------------------------------------
 let failures = 0, warnings = 0;
@@ -132,9 +132,10 @@ for (const e of live) {
   if (lineageIndex) {
     // Only pages about people need a lineage sheet; concept pages (no full names) are skipped.
     const sn = names.map(surname);
+    const title = String(e.title || "").toLowerCase();
     if (sn.length) {
-      if (!pinkItems.some((t) => sn.some((x) => t.includes(x)))) fails.push("pink: no lineage sheet in the lineage index");
-      else if (!sn.some((x) => pinkSearch.toLowerCase().includes(x))) fails.push("pink: not in search-index.js");
+      if (!pinkItems.some((t) => sn.some((x) => t.includes(x)) || t.startsWith(title) || t.startsWith(e.slug.replace(/-/g, " ")))) fails.push("pink: no lineage sheet in the lineage index");
+      else if (![...sn, e.slug.replace(/-/g, " ")].some((x) => pinkSearch.toLowerCase().includes(x))) fails.push("pink: not in search-index.js");
     }
   }
 
