@@ -16,7 +16,7 @@ I’ve been reverse engineering and debugging and nerding out about the concept 
 
 As a child I was fascinated by the sacred, by hidden knowledge, by people relating with one another, by understanding the beginnings of things and how they came to be. By what it meant when people told me they loved me and how that got expressed in various ways.
 
-[bell hooks](https://en.wikipedia.org/wiki/Bell_hooks) speaks of love so elegantly. She builds on M. Scott Peck’s definition, who was building on Thomas Aquinas’ work. They gave me my favorite definition of love:
+[bell hooks](/library/bell-hooks/) speaks of love so elegantly. She builds on [M. Scott Peck](/library/m-scott-peck/)’s definition, who was building on [Thomas Aquinas](/library/thomas-aquinas/)’ work. They gave me my favorite definition of love:
 
 > Love is "The will to extend one’s self for the purpose of nurturing one’s own or another’s spiritual growth." —M. Scott Peck
 

@@ -108,7 +108,7 @@ Compassion is equal parts self and other care, starting with self.
 
 Sometimes all someone wants to do is cast their shadow on you. Be your own light.
 
-That’s when I start thinking about Sapolsky’s (relatively) peaceful baboon troop and how they achieve it.
+That’s when I start thinking about [Sapolsky](/library/robert-sapolsky/)’s (relatively) peaceful baboon troop and how they achieve it.
 
 Listen to what’s important. Clear standards, kind behavior, strong boundaries, and a path to diffuse emotion, rationally, can improve systems of change.
 
