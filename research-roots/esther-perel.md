@@ -42,5 +42,7 @@ related:
   - david-schnarch
   - emily-nagoski
   - sue-johnson
+  - betty-martin
+  - nancy-friday
 heartLine: Keep enough space between you that there’s someone to reach for.
 ---

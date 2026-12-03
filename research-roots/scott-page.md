@@ -10,7 +10,7 @@ field: Complexity science · Collective intelligence
 tagline: Different ways of seeing make a group smarter.
 who:
   - Scott Page is a professor at the University of Michigan who studies complex systems, and he has long been external faculty at the Santa Fe Institute. His lecture series *Understanding Complexity* (2009) explains how systems made of many adapting parts, like markets, cities and cultures, produce patterns none of the parts intended.
-  - "*The Wisdom of Crowds* is James Surowiecki’s book. Page supplied much of the math underneath it. With Lu Hong he showed that [groups of diverse problem solvers can outperform groups of top individual performers](https://doi.org/10.1073/pnas.0403723101), and his diversity prediction theorem shows why a crowd’s guess can beat its average member. How far those results generalize is still debated."
+  - "*The Wisdom of Crowds* is [James Surowiecki](/library/james-surowiecki/)’s book. Page supplied much of the math underneath it. With [Lu Hong](https://www.luc.edu/quinlan/faculty/luhong.shtml) he showed that [groups of diverse problem solvers can outperform groups of top individual performers](https://doi.org/10.1073/pnas.0403723101), and his diversity prediction theorem shows why a crowd’s guess can beat its average member. How far those results generalize is still debated."
 concepts:
   - term: Complex, not just complicated
     def: A complicated system has many parts. A complex one has parts that adapt to each other.
@@ -48,5 +48,6 @@ related:
   - wisecrowding
   - russell-ackoff
   - donella-meadows
+  - james-surowiecki
 heartLine: Different minds see more of the truth together.
 ---

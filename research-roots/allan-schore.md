@@ -9,7 +9,7 @@ people: Allan Schore (b. 1943)
 field: Developmental neuroscience · Affect regulation
 tagline: We learn to steady ourselves by first being steadied by someone else.
 who:
-  - Allan Schore, sometimes called “the American Bowlby,” brought attachment, neuroscience and developmental psychology together in what he calls regulation theory. In *Affect Regulation and the Origin of the Self* (1994) he argued that a caregiver’s attuned, mostly nonverbal contact shapes the infant’s developing ability to regulate emotion.
+  - Allan Schore, sometimes called “the American [Bowlby](/library/attachment-theory/),” brought attachment, neuroscience and developmental psychology together in what he calls regulation theory. In *Affect Regulation and the Origin of the Self* (1994) he argued that a caregiver’s attuned, mostly nonverbal contact shapes the infant’s developing ability to regulate emotion.
   - Secure attachment, in this view, builds a nervous system that can settle itself. Misattunement that never gets repaired leaves that capacity more fragile. Repair, a break followed by reconnection, is where resilience is built.
 concepts:
   - term: Affect regulation

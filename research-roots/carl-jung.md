@@ -9,8 +9,8 @@ people: Carl Gustav Jung (1875–1961)
 field: Analytical psychology
 tagline: What we refuse to see in ourselves, we keep meeting in other people.
 who:
-  - "Carl Jung was a Swiss psychiatrist and the founder of analytical psychology. After an early collaboration with Sigmund Freud, he broke away to develop his own map of the psyche: the personal unconscious, the collective unconscious and its archetypes, and the lifelong process he called individuation."
-  - "His work shaped Joseph Campbell’s hero’s journey, Clarissa Pinkola Estés’s story medicine and Maureen Murdock’s heroine’s journey, and it echoes in parts work like Internal Family Systems. Most of his ideas come from clinical observation, dreams and comparative myth rather than controlled studies. We treat them as a working map, not proven science."
+  - "Carl Jung was a Swiss psychiatrist and the founder of analytical psychology. After an early collaboration with [Sigmund Freud](/library/sigmund-freud/), he broke away to develop his own map of the psyche: the personal unconscious, the collective unconscious and its archetypes, and the lifelong process he called individuation."
+  - "His work shaped [Joseph Campbell](/library/joseph-campbell/)’s hero’s journey, [Clarissa Pinkola Estés](/library/clarissa-pinkola-estes/)’s story medicine and [Maureen Murdock](/library/maureen-murdock/)’s heroine’s journey, and it echoes in parts work like [Internal Family Systems](/library/richard-schwartz/). Most of his ideas come from clinical observation, dreams and comparative myth rather than controlled studies. We treat them as a working map, not proven science."
 concepts:
   - term: The shadow
     def: The parts of ourselves we disown because they didn’t feel safe or acceptable. Unseen, they run us from the side.
@@ -52,5 +52,7 @@ related:
   - clarissa-pinkola-estes
   - maureen-murdock
   - richard-schwartz
+  - sigmund-freud
+  - gi-gurdjieff
 heartLine: Wholeness, not perfection. What you take back makes you more yourself.
 ---

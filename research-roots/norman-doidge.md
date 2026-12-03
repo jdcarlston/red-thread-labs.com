@@ -10,7 +10,7 @@ field: Psychiatry · Neuroplasticity
 tagline: The same plasticity that dug the rut can build the road out.
 who:
   - "Norman Doidge, a psychiatrist, gathered the science of neuroplasticity for a general audience in *The Brain That Changes Itself* (2007): the once-surprising finding that the adult brain physically reorganizes with experience throughout life."
-  - The principle goes back to Donald Hebb’s 1949 idea, often summed up as “neurons that fire together wire together,” and to researchers such as Michael Merzenich and Edward Taub. It replaced the picture of a fixed adult brain with one that can be trained.
+  - The principle goes back to [Donald Hebb](/library/donald-hebb/)’s 1949 idea, often summed up as “neurons that fire together wire together,” and to researchers such as [Michael Merzenich](https://en.wikipedia.org/wiki/Michael_Merzenich) and [Edward Taub](https://en.wikipedia.org/wiki/Edward_Taub). It replaced the picture of a fixed adult brain with one that can be trained.
 concepts:
   - term: Neuroplasticity
     def: The brain rewires with experience across the lifespan.
@@ -42,5 +42,6 @@ related:
   - eric-kandel
   - memory-reconsolidation
   - daniel-siegel
+  - donald-hebb
 heartLine: Practice is how a new road gets built.
 ---

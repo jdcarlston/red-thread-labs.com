@@ -9,7 +9,7 @@ people: David Schnarch (1946–2020)
 field: Clinical psychology · Sex therapy
 tagline: You can’t merge your way to desire.
 who:
-  - "David Schnarch, a clinical psychologist and sex therapist, built the Crucible Approach on Bowen’s idea of differentiation: staying connected to a partner while remaining a distinct self. In *Passionate Marriage* (1997) he argued that emotional fusion smothers desire."
+  - "David Schnarch, a clinical psychologist and sex therapist, built the Crucible Approach on [Bowen](/library/murray-bowen/)’s idea of differentiation: staying connected to a partner while remaining a distinct self. In *Passionate Marriage* (1997) he argued that emotional fusion smothers desire."
   - Growth, in his view, comes when partners can soothe themselves, tolerate the discomfort of real intimacy, and hold on to themselves in conflict instead of collapsing or fleeing. He called marriage a “people-growing machine.” In *Intimacy & Desire* (2009) he described four points of balance for doing that.
 concepts:
   - term: Differentiation

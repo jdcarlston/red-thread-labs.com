@@ -9,7 +9,7 @@ people: Maureen Murdock (b. 1945)
 field: Jungian psychotherapy
 tagline: The descent Campbell’s map left out.
 who:
-  - Maureen Murdock is an American Jungian psychotherapist who studied with Joseph Campbell. When she asked him about a feminine version of the journey, she has written, he told her women didn’t need to make it. She disagreed.
+  - Maureen Murdock is an American Jungian psychotherapist who studied with [Joseph Campbell](/library/joseph-campbell/). When she asked him about a feminine version of the journey, she has written, he told her women didn’t need to make it. She disagreed.
   - "*The Heroine’s Journey* (1990) maps a different arc: turning away from the feminine, climbing into worldly achievement, a fall into an underworld, and a return that heals the split. It is a widely used companion to Campbell’s monomyth, for people of any gender."
 concepts:
   - term: Separation from the feminine

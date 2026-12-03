@@ -39,5 +39,6 @@ related:
   - ramana-maharshi
   - thich-nhat-hanh
   - ibn-arabi
+  - john-odonohue
 heartLine: Let go, and see what holds you.
 ---

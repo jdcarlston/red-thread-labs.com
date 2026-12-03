@@ -10,7 +10,7 @@ field: Social psychology
 tagline: If strangers can build closeness on purpose, so can you.
 who:
   - "Arthur Aron, a social psychologist, developed with Elaine Aron the self-expansion model of love: we’re drawn to relationships that enlarge who we are, and falling in love is a rapid expansion of the self."
-  - In [“The Experimental Generation of Interpersonal Closeness” (1997)](https://doi.org/10.1177/0146167297234003) he and colleagues showed that pairs of strangers taking turns answering increasingly personal questions, the source of the famous 36 Questions, felt real closeness in about 45 minutes. He also worked with Helen Fisher on brain imaging of romantic love.
+  - In [“The Experimental Generation of Interpersonal Closeness” (1997)](https://doi.org/10.1177/0146167297234003) he and colleagues showed that pairs of strangers taking turns answering increasingly personal questions, the source of the famous 36 Questions, felt real closeness in about 45 minutes. He also worked with [Helen Fisher](/library/helen-fisher/) on brain imaging of romantic love.
 concepts:
   - term: Self-expansion
     def: We seek relationships that grow the self.

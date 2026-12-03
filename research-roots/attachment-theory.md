@@ -9,8 +9,8 @@ people: John Bowlby (1907–1990) & Mary Ainsworth (1913–1999)
 field: Developmental psychology
 tagline: We are shaped by who was there when we reached out.
 who:
-  - Bowlby showed that the bond between child and caregiver isn’t learned dependency. It’s an evolved survival system, as basic as feeding. Ainsworth’s [“Strange Situation” studies](https://doi.org/10.2307/1127388) identified secure, anxious-ambivalent and avoidant patterns in how infants use a caregiver as a safe base and a haven. Mary Main and Judith Solomon later added the [disorganized pattern](https://pmc.ncbi.nlm.nih.gov/articles/PMC5817243/).
-  - Their work is the backbone of adult attachment research, Emotionally Focused Therapy, and our whole picture of how early safety, or its absence, organizes a life.
+  - Bowlby showed that the bond between child and caregiver isn’t learned dependency. It’s an evolved survival system, as basic as feeding. Ainsworth’s [“Strange Situation” studies](https://doi.org/10.2307/1127388) identified secure, anxious-ambivalent and avoidant patterns in how infants use a caregiver as a safe base and a haven. [Mary Main](/library/mary-main/) and Judith Solomon later added the [disorganized pattern](https://pmc.ncbi.nlm.nih.gov/articles/PMC5817243/).
+  - Their work is the backbone of adult attachment research, [Emotionally Focused Therapy](/library/sue-johnson/), and our whole picture of how early safety, or its absence, organizes a life.
 concepts:
   - term: Safe base & haven
     def: A secure figure is both a base to explore from and a haven to return to. Feeling safe is what lets a person venture out.
@@ -46,5 +46,6 @@ sources:
 related:
   - hazan-shaver
   - earned-secure-attachment
+  - mary-main
 heartLine: Security isn’t something you were given or denied for good. It can be earned.
 ---

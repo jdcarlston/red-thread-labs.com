@@ -9,8 +9,8 @@ people: Cindy Hazan & Phillip Shaver (1987)
 field: Social psychology · Adult attachment
 tagline: Adult love runs on the same system that kept us close as infants.
 who:
-  - Cindy Hazan and Phillip Shaver carried Bowlby and Ainsworth out of the nursery and into adult romance. Their 1987 paper, [“Romantic Love Conceptualized as an Attachment Process,”](https://doi.org/10.1037/0022-3514.52.3.511) proposed that the bond between adult partners grows from the same attachment system that bonds an infant to a caregiver.
-  - Two questionnaire studies found secure, anxious and avoidant patterns in adults, in roughly the same proportions as in infants, and found that each pattern experiences love differently. The paper launched the field of adult attachment. Shaver and Mario Mikulincer later gathered decades of that research in [*Attachment in Adulthood*](https://www.guilford.com/books/Attachment-in-Adulthood/Mikulincer-Shaver/9781462533817).
+  - Cindy Hazan and Phillip Shaver carried Bowlby and [Ainsworth](/library/attachment-theory/) out of the nursery and into adult romance. Their 1987 paper, [“Romantic Love Conceptualized as an Attachment Process,”](https://doi.org/10.1037/0022-3514.52.3.511) proposed that the bond between adult partners grows from the same attachment system that bonds an infant to a caregiver.
+  - Two questionnaire studies found secure, anxious and avoidant patterns in adults, in roughly the same proportions as in infants, and found that each pattern experiences love differently. The paper launched the field of adult attachment. Shaver and [Mario Mikulincer](https://en.wikipedia.org/wiki/Mario_Mikulincer) later gathered decades of that research in [*Attachment in Adulthood*](https://www.guilford.com/books/Attachment-in-Adulthood/Mikulincer-Shaver/9781462533817).
 concepts:
   - term: Adult attachment styles
     def: Secure, anxious and avoidant patterns carried into romantic love.
@@ -46,5 +46,6 @@ sources:
 related:
   - attachment-theory
   - earned-secure-attachment
+  - mary-main
 heartLine: The pattern is old. That’s exactly why it can be changed.
 ---

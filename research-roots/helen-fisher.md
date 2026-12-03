@@ -10,7 +10,7 @@ field: Biological anthropology
 tagline: Romantic love is less an emotion than a drive.
 who:
   - "Helen Fisher was a biological anthropologist at Rutgers and a senior research fellow at the Kinsey Institute. She proposed that mating runs on [three brain systems](https://doi.org/10.1007/s12110-998-1010-5): lust, romantic attraction and attachment, which can fire out of step with each other."
-  - "With Arthur Aron and Lucy Brown she scanned the brains of people newly in love and found [reward circuitry](https://doi.org/10.1152/jn.00838.2004) lighting up much as it does with hunger or thirst. Her conclusion: romantic love behaves like a drive, which is why it is so hard to reason your way out of."
+  - "With [Arthur Aron](/library/arthur-aron/) and Lucy Brown she scanned the brains of people newly in love and found [reward circuitry](https://doi.org/10.1152/jn.00838.2004) lighting up much as it does with hunger or thirst. Her conclusion: romantic love behaves like a drive, which is why it is so hard to reason your way out of."
 concepts:
   - term: Three systems
     def: Lust, romantic attraction, and attachment, each with its own chemistry.

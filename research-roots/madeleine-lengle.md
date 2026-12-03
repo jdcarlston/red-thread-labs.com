@@ -12,7 +12,7 @@ field: Original practice · Fantasy literature
 tagline: Spoken communion through every sense.
 who:
   - "Madeleine L’Engle was an American writer best known for *A Wrinkle in Time* (1962). In its sequel, *A Wind in the Door* (1973), she introduced “kything”: her characters share thoughts and feelings without words, so fully that one can almost see through the other’s eyes and feel through their senses."
-  - She found the word in an old Scots dictionary, where to kythe means to make known, to show, to let yourself be seen. It comes from the same Old English root as “kith,” the people you know well, as in “kith and kin.” Where Heinlein’s “grok” names understanding something so completely it becomes part of you, kything names making yourself known to someone else, and letting them all the way in.
+  - She found the word in an old Scots dictionary, where to kythe means to make known, to show, to let yourself be seen. It comes from the same Old English root as “kith,” the people you know well, as in “kith and kin.” Where [Heinlein](/library/robert-heinlein/)’s “grok” names understanding something so completely it becomes part of you, kything names making yourself known to someone else, and letting them all the way in.
 concepts:
   - term: Kything
     def: A verbal sensory communion. You share an experience so fully, through every sense, that the person listening can almost live it with you.

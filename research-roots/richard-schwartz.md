@@ -10,7 +10,7 @@ field: Family therapy · Parts work
 tagline: There are no bad parts.
 who:
   - "Richard Schwartz trained as a family-systems therapist and kept hearing clients describe distinct inner “parts,” each with its own feelings and agenda. He mapped them as an inner family: protective managers, reactive firefighters, and the young, hurt exiles they guard, all around a core Self that is calm, curious and compassionate."
-  - Internal Family Systems (IFS) treats change as stepping back from a part, hearing what it protects, and letting the Self lead. It stands in a long line of parts work, from Jung to Voice Dialogue. Research on IFS is growing but still early; [a 2013 trial](https://doi.org/10.3899/jrheum.121465) in people with rheumatoid arthritis was one of the first.
+  - Internal Family Systems (IFS) treats change as stepping back from a part, hearing what it protects, and letting the Self lead. It stands in a long line of parts work, from [Jung](/library/carl-jung/) to Voice Dialogue. Research on IFS is growing but still early; [a 2013 trial](https://doi.org/10.3899/jrheum.121465) in people with rheumatoid arthritis was one of the first.
 concepts:
   - term: The Self
     def: A calm, curious, compassionate core that is always there underneath.

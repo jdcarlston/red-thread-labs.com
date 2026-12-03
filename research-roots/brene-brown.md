@@ -10,8 +10,8 @@ field: Social work research
 tagline: Vulnerability is where connection starts, and trust is how it grows.
 who:
   - Brené Brown, a research professor of social work at the University of Houston, studied shame, vulnerability and what she calls wholeheartedness through thousands of interviews. Her [shame resilience theory](https://doi.org/10.1606/1044-3894.3483) describes how people recognize shame and move through it with empathy.
-  - "She popularized the distinction between shame (“I am bad”) and guilt (“I did something bad”), building on June Tangney’s experimental work, and found that people with a strong sense of connection shared the courage to be imperfect and seen. Her findings are qualitative: research-informed language for what people feel, more than a tested method of change."
-  - "Her later work turns to courage and trust. In *Dare to Lead* (2018) she describes courage as four skills anyone can learn: rumbling with vulnerability, living into your values, braving trust, and learning to rise after a fall. She borrows Charles Feltman’s definition of trust, choosing to risk making something you value vulnerable to someone else’s actions, and breaks it into seven elements she calls BRAVING."
+  - "She popularized the distinction between shame (“I am bad”) and guilt (“I did something bad”), building on June [Tangney](/library/june-tangney/)’s experimental work, and found that people with a strong sense of connection shared the courage to be imperfect and seen. Her findings are qualitative: research-informed language for what people feel, more than a tested method of change."
+  - "Her later work turns to courage and trust. In *Dare to Lead* (2018) she describes courage as four skills anyone can learn: rumbling with vulnerability, living into your values, braving trust, and learning to rise after a fall. She borrows [Charles Feltman](https://penguinrandomhouse.ca/authors/2308031/charles-feltman)’s definition of trust, choosing to risk making something you value vulnerable to someone else’s actions, and breaks it into seven elements she calls BRAVING."
 concepts:
   - term: Shame resilience
     def: Shame grows in secrecy and judgment and shrinks when spoken and met with empathy.
@@ -91,5 +91,6 @@ related:
   - helen-block-lewis
   - kristin-neff
   - dw-winnicott
+  - martha-beck
 heartLine: Being seen gets more survivable each time you practice it.
 ---

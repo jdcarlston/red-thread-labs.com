@@ -10,7 +10,7 @@ field: Biology of cognition
 tagline: Everything said is said by an observer.
 who:
   - Chilean biologists Humberto Maturana and Francisco Varela argued in *Autopoiesis and Cognition* (1980) and *The Tree of Knowledge* (1987) that living things are self-producing systems, and that cognition isn’t taking in a ready-made world but bringing one forth through ongoing coupling with an environment.
-  - Varela, with Evan Thompson and Eleanor Rosch, carried this into *The Embodied Mind* (1991), which helped found the enactive view of cognition and brought Buddhist meditation into conversation with cognitive science.
+  - Varela, with [Evan Thompson](/library/thompson-rosch/) and Eleanor Rosch, carried this into *The Embodied Mind* (1991), which helped found the enactive view of cognition and brought Buddhist meditation into conversation with cognitive science.
 concepts:
   - term: Autopoiesis
     def: Living systems continually produce themselves.
@@ -42,5 +42,6 @@ related:
   - george-kelly
   - gregory-bateson
   - anais-nin
+  - thompson-rosch
 heartLine: Change how you perceive, and a different world appears.
 ---

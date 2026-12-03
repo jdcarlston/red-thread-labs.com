@@ -42,5 +42,6 @@ related:
   - norman-doidge
   - memory-reconsolidation
   - joseph-ledoux
+  - donald-hebb
 heartLine: Who you become is written, and rewritten, by practice.
 ---

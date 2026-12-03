@@ -10,7 +10,7 @@ field: Cybernetics · Systems
 tagline: Information is the pattern that steers.
 who:
   - Norbert Wiener founded cybernetics in 1948 as the science of “control and communication in the animal and the machine,” and insisted that information is its own category, “neither matter nor energy.” Earlier, [Warren McCulloch and Walter Pitts (1943)](https://doi.org/10.1007/BF02478259) showed that simple model neurons could compute logic, launching the computational view of mind.
-  - Later, [Roger Conant and W. Ross Ashby (1970)](https://doi.org/10.1080/00207727008920220) proved that every good regulator of a system must contain a model of that system. This tradition, carried through the Macy Conferences, is where Gregory Bateson found many of his ideas.
+  - Later, [Roger Conant and W. Ross Ashby (1970)](https://doi.org/10.1080/00207727008920220) proved that every good regulator of a system must contain a model of that system. This tradition, carried through the Macy Conferences, is where [Gregory Bateson](/library/gregory-bateson/) found many of his ideas.
 concepts:
   - term: Feedback
     def: Systems steer by comparing results to goals and adjusting.

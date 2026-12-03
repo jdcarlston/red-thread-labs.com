@@ -10,8 +10,8 @@ people: Judith DeLozier
 field: NLP · Somatic learning
 tagline: Understanding isn’t something you look at. It’s somewhere you stand.
 who:
-  - Judith DeLozier was part of the original NLP circle at UC Santa Cruz. With John Grinder she wrote *Turtles All the Way Down* (1987), which gave the three perceptual positions their formal shape using Bateson’s idea of multiple descriptions, and co-developed NLP’s New Code.
-  - "With a background in dance and anthropology, she developed somatic syntax: learning through the sequence and quality of movement. She insisted the positions be taken in the body, not just imagined. She later co-founded NLP University with Robert Dilts."
+  - Judith DeLozier was part of the original NLP circle at UC Santa Cruz. With [John Grinder](/library/bandler-grinder/) she wrote *Turtles All the Way Down* (1987), which gave the three perceptual positions their formal shape using [Bateson](/library/gregory-bateson/)’s idea of multiple descriptions, and co-developed NLP’s New Code.
+  - "With a background in dance and anthropology, she developed somatic syntax: learning through the sequence and quality of movement. She insisted the positions be taken in the body, not just imagined. She later co-founded NLP University with [Robert Dilts](/library/robert-dilts/)."
 concepts:
   - term: Triple description
     def: "Self, other and observer: three ways of describing the same moment."

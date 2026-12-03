@@ -42,5 +42,6 @@ related:
   - martin-buber
   - brave-spaces
   - priya-parker
+  - richard-feynman
 heartLine: When we stop defending, we can start understanding together.
 ---

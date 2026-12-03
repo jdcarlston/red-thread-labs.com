@@ -45,5 +45,6 @@ related:
   - gregory-bateson
   - perceptual-positions
   - bertrand-russell
+  - gi-gurdjieff
 heartLine: A state is a visit. A stage is a home.
 ---

@@ -20,7 +20,7 @@ concepts:
     def: You can honor the feeling without signing on to the facts.
   - term: Ask first
     def: “Do you want ideas, or do you want to vent?”
-context: Sorensen makes validation simple to practice, and pairs well with Linehan’s levels. In the labs, validating first is one of the most reliable ways to lower the temperature of a conversation.
+context: Sorensen makes validation simple to practice, and pairs well with [Linehan](/library/marsha-linehan/)’s levels. In the labs, validating first is one of the most reliable ways to lower the temperature of a conversation.
 exercise:
   title: Validate before you fix
   time: Through the week

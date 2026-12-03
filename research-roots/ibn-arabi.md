@@ -10,7 +10,7 @@ field: Sufism · Mystical philosophy · Poetry
 tagline: A heart that can take every form.
 who:
   - Muhyiddin Ibn al-Arabi was born in Murcia in Muslim Spain, traveled across North Africa and the Middle East, and settled in Damascus. Later Sufis called him *al-Shaykh al-Akbar*, the Greatest Master. His writings include the vast *Meccan Illuminations* and the *Bezels of Wisdom*.
-  - "In his love poetry, *The Interpreter of Desires*, he wrote of a heart capable of every form, and declared, in R. A. Nicholson’s 1911 translation: “I follow the religion of Love.” Henry Corbin’s study of him highlighted the creative power of the heart."
+  - "In his love poetry, *The Interpreter of Desires*, he wrote of a heart capable of every form, and declared, in R. A. Nicholson’s 1911 translation: “I follow the religion of Love.” [Henry Corbin](https://en.wikipedia.org/wiki/Henry_Corbin)’s study of him highlighted the creative power of the heart."
 concepts:
   - term: The heart that takes every form
     def: Openness wide enough to hold many paths.

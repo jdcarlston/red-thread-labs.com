@@ -9,7 +9,7 @@ people: Rev. Dr. Robert Dee McDonald · Telos Healing Center
 field: Clinical research · NLP · Transpersonal teaching
 tagline: What the body feels becomes what we mean.
 who:
-  - Rev. Dr. Robert Dee McDonald trained as a clinical researcher at the VA, studied NLP in the lineage of Bandler, Grinder and Robert Dilts, and earned a Doctor of Divinity from the Emerson Theological Institute. With his wife, Rev. Dr. Luzette McDonald, he founded the [Telos Healing Center](https://teloscenter.com) in Yorba Linda, California.
+  - Rev. Dr. Robert Dee McDonald trained as a clinical researcher at the VA, studied NLP in the lineage of Bandler, Grinder and [Robert Dilts](/library/robert-dilts/), and earned a Doctor of Divinity from the Emerson Theological Institute. With his wife, Rev. Dr. Luzette McDonald, he founded the [Telos Healing Center](https://teloscenter.com) in Yorba Linda, California.
   - "His work centers on interoception, the sense of what is happening inside the body, and how those inner signals map to the meaning we make and to how we regulate our emotions. He brought this together with NLP in The Destination Method."
   - For more than fifty years he has taught across the United States, Europe, South America, Asia, Australia and New Zealand. He describes his mission as to heal and be healed, and insists on the second half. JD Carlston trained directly with him.
 concepts:

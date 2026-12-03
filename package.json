@@ -5,7 +5,8 @@
     "build": "eleventy",
     "start": "eleventy --serve",
     "media:upload": "rclone copy media r2-rtl:red-thread-labs-media --exclude .DS_Store --progress",
-    "new:lineage": "node scripts/new-lineage.js"
+    "new:lineage": "node scripts/new-lineage.js",
+    "check:library": "node scripts/check-library.js"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",

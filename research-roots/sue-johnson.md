@@ -9,7 +9,7 @@ people: Sue Johnson (1947–2024)
 field: Couple therapy · Adult attachment
 tagline: Love is a bond, and bonds can be repaired.
 who:
-  - "Sue Johnson was a clinical psychologist in Ottawa who, with Leslie Greenberg in the 1980s, developed Emotionally Focused Therapy (EFT) for couples. She took Bowlby’s attachment theory into adult love and read most couple fights as protest: underneath the criticism or the stonewalling, each partner is asking “Are you there for me? Do I matter to you?”"
+  - "Sue Johnson was a clinical psychologist in Ottawa who, with Leslie Greenberg in the 1980s, developed Emotionally Focused Therapy (EFT) for couples. She took [Bowlby](/library/attachment-theory/)’s attachment theory into adult love and read most couple fights as protest: underneath the criticism or the stonewalling, each partner is asking “Are you there for me? Do I matter to you?”"
   - EFT became one of the best-studied couple therapies. [A 1999 review of the outcome studies](https://doi.org/10.1093/clipsy.6.1.67) found large effects, and [a 2013 brain-imaging study](https://doi.org/10.1371/journal.pone.0079314) found that after EFT, holding a partner’s hand calmed the brain’s response to threat. Her book *Hold Me Tight* (2008) brought the work to couples directly.
 concepts:
   - term: The negative cycle

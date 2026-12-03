@@ -9,7 +9,7 @@ people: Alfred Adler (1870–1937)
 field: Medicine · Individual psychology
 tagline: Not only where you came from, but where you’re headed.
 who:
-  - Alfred Adler, a Viennese physician and early member of Freud’s circle, left in 1911 and founded Individual Psychology. Where Freud asked what caused a behavior, Adler asked what it was for. Every symptom and pattern, he argued, serves a goal the person set early in life, mostly without knowing it.
+  - Alfred Adler, a Viennese physician and early member of [Freud](/library/sigmund-freud/)’s circle, left in 1911 and founded Individual Psychology. Where Freud asked what caused a behavior, Adler asked what it was for. Every symptom and pattern, he argued, serves a goal the person set early in life, mostly without knowing it.
   - "Drawing on Hans Vaihinger’s *Philosophy of “As If”*, he called that goal a guiding fiction: not true, but lived as if it were. His student Rudolf Dreikurs carried the work into parenting and schools, with the phrase “the courage to be imperfect.” Adler’s ideas run through much of modern therapy and coaching."
 concepts:
   - term: Purpose
@@ -47,5 +47,6 @@ related:
   - george-kelly
   - robert-dilts
   - carl-rogers
+  - sigmund-freud
 heartLine: You are pulled by a future, and you can choose a new one.
 ---

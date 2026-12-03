@@ -46,5 +46,7 @@ related:
   - bud-craig
   - fritz-perls
   - deb-dana
+  - stephen-porges
+  - gabor-mate
 heartLine: A little at a time is how the body learns it can come back.
 ---

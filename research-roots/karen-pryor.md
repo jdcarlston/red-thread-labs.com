@@ -10,7 +10,7 @@ people: Karen Pryor · building on B. F. Skinner
 field: Behavioral science and animal training
 tagline: Notice what you want more of, and mark it the moment it happens.
 who:
-  - "B. F. Skinner’s research on operant conditioning showed that behavior is shaped by its consequences: actions followed by something rewarding become more likely. He also showed how complex behavior can be built step by step, by reinforcing small approximations of it, a process he called shaping."
+  - "[B. F. Skinner](/library/bf-skinner/)’s research on operant conditioning showed that behavior is shaped by its consequences: actions followed by something rewarding become more likely. He also showed how complex behavior can be built step by step, by reinforcing small approximations of it, a process he called shaping."
   - "Karen Pryor, a marine-mammal trainer and biologist, brought that science into gentle, humane use. Her book *Don’t Shoot the Dog!* (1984) applies positive reinforcement to animals, children, partners and ourselves, and she popularized clicker training, which uses a distinct signal to mark the exact moment of a wanted behavior."
 concepts:
   - term: Positive reinforcement
@@ -21,7 +21,7 @@ concepts:
     def: Building toward a bigger change by rewarding small steps in the right direction, rather than waiting for the finished behavior.
   - term: Catch them getting it right
     def: Attention is a reward. Noticing what goes well works better, and feels better, than correcting what goes wrong.
-context: "Pryor gives the labs a kind, precise way to think about habit and change, in ourselves and in the people we love. Most of us try to change each other by pointing out what’s wrong. Shaping turns that around: you notice the small moments you want more of and mark them warmly, right away. It’s the same principle behind Gottman’s research on appreciation, made practical."
+context: "Pryor gives the labs a kind, precise way to think about habit and change, in ourselves and in the people we love. Most of us try to change each other by pointing out what’s wrong. Shaping turns that around: you notice the small moments you want more of and mark them warmly, right away. It’s the same principle behind [Gottman](/library/john-gottman/)’s research on appreciation, made practical."
 exercise:
   title: The training game
   time: About 20 minutes, in a group of three or more
@@ -43,5 +43,6 @@ related:
   - william-james
   - alison-armstrong
   - john-gottman
+  - bf-skinner
 heartLine: What you notice, grows.
 ---

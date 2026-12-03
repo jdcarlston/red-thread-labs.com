@@ -11,7 +11,7 @@ field: Sex education · Health behavior
 tagline: The stress is not the stressor. Dealing with one doesn’t deal with the other.
 who:
   - Emily Nagoski holds a PhD in health behavior and trained at the Kinsey Institute. *Come As You Are* (2015) applied the [dual control model](https://doi.org/10.1016/S0149-7634(00)00024-5) of sexual response, an accelerator and a brake, to women’s everyday experience.
-  - "The dual control model, from John Bancroft and Erick Janssen at the Kinsey Institute, says arousal comes from two separate systems: an accelerator that notices reasons to turn on, and brakes that notice reasons to turn off. People differ in how sensitive each one is, and those differences explain a lot of the variety in desire. Nagoski’s point for everyday life is that many people press harder on the accelerator when the real problem is the brakes."
+  - "The dual control model, from John Bancroft and Erick Janssen at the [Kinsey Institute](https://kinseyinstitute.org/research/dual-control-model.php), says arousal comes from two separate systems: an accelerator that notices reasons to turn on, and brakes that notice reasons to turn off. People differ in how sensitive each one is, and those differences explain a lot of the variety in desire. Nagoski’s point for everyday life is that many people press harder on the accelerator when the real problem is the brakes."
   - With her twin sister Amelia Nagoski she wrote *Burnout* (2019), which separates the stressor from the stress. You can remove the thing that stressed you and still carry the stress, because the body’s stress response needs to complete, through movement, breath, connection, laughter, crying or creative expression.
 concepts:
   - term: Completing the stress cycle
@@ -69,5 +69,6 @@ related:
   - robert-sapolsky
   - peter-levine
   - esther-perel
+  - betty-martin
 heartLine: Let the body finish what the day started.
 ---

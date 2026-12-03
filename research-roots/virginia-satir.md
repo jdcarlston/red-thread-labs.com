@@ -44,5 +44,6 @@ related:
   - fritz-perls
   - bandler-grinder
   - murray-bowen
+  - salvador-minuchin
 heartLine: The stance that pushes people away is a very good try at keeping them close.
 ---

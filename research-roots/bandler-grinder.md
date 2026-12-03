@@ -9,7 +9,7 @@ people: Richard Bandler (b. 1950) & John Grinder (b. 1940)
 field: NLP · Modeling
 tagline: They didn’t ask why it worked. They asked what, exactly, was working.
 who:
-  - "Richard Bandler, a mathematics and computer-science student, and John Grinder, a linguist, met at UC Santa Cruz in the early 1970s, in the circle around Gregory Bateson. Their method was modeling: studying not what gifted therapists believed they were doing, but the actual patterns of language and behavior that produced their results. Their main models were Virginia Satir, Fritz Perls and Milton Erickson."
+  - "Richard Bandler, a mathematics and computer-science student, and John Grinder, a linguist, met at UC Santa Cruz in the early 1970s, in the circle around [Gregory Bateson](/library/gregory-bateson/). Their method was modeling: studying not what gifted therapists believed they were doing, but the actual patterns of language and behavior that produced their results. Their main models were [Virginia Satir](/library/virginia-satir/), [Fritz Perls](/library/fritz-perls/) and Milton [Erickson](/library/milton-erickson/)."
   - "From that came the Meta-Model, in *The Structure of Magic* (1975), and perceptual positions, made explicit in *Frogs into Princes* (1979). To be honest about the evidence: [A 2012 systematic review](https://doi.org/10.3399/bjgp12X658287) found little support for NLP as a treatment. Its lasting value, for us, is the modeling method and a handful of precise tools."
 concepts:
   - term: Modeling
@@ -46,5 +46,6 @@ related:
   - fritz-perls
   - milton-erickson
   - robert-dilts
+  - steve-connirae-andreas
 heartLine: Excellence has a structure, and structure can be learned.
 ---

@@ -30,7 +30,7 @@ exercise:
     - "If it isn’t important, let it go. If it is, turn it into a clear request: “Would you…?”"
     - Each day, also tell them one specific thing you appreciate.
     - At the end of the week, notice any change in how they respond to you.
-  why: "Armstrong’s teaching, like Gottman’s research on appreciation, points to the same thing: people respond better to appreciation and clear requests than to correction. A week of practice is enough to notice the difference."
+  why: "Armstrong’s teaching, like [Gottman](/library/john-gottman/)’s research on appreciation, points to the same thing: people respond better to appreciation and clear requests than to correction. A week of practice is enough to notice the difference."
 sources:
   - cite: Alison A. Armstrong (2003), *Keys to the Kingdom*. PAX Programs.
     url: https://search.worldcat.org/search?q=Keys+to+the+Kingdom+Alison+Armstrong

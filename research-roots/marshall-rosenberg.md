@@ -9,7 +9,7 @@ people: Marshall B. Rosenberg (1934–2015)
 field: Clinical psychology · Conflict resolution
 tagline: Every judgment is the tragic expression of an unmet need.
 who:
-  - "Marshall Rosenberg, a clinical psychologist who studied with Carl Rogers, developed Nonviolent Communication (NVC). It is built on four parts: what you observed, what you feel, what you need, and what you request."
+  - "Marshall Rosenberg, a clinical psychologist who studied with [Carl Rogers](/library/carl-rogers/), developed Nonviolent Communication (NVC). It is built on four parts: what you observed, what you feel, what you need, and what you request."
   - "He founded the Center for Nonviolent Communication and taught NVC in many countries, including in conflict zones, prisons and schools. His teaching image: “jackal” language judges and demands, “giraffe” language, named for the animal with the largest heart, listens for the need underneath."
 concepts:
   - term: Observation, feeling, need, request
@@ -42,5 +42,6 @@ related:
   - carl-rogers
   - michael-sorensen
   - matthew-lieberman
+  - naomi-aldort
 heartLine: When you hear the need, the enemy disappears.
 ---

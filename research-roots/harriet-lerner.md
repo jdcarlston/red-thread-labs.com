@@ -9,7 +9,7 @@ people: Harriet Lerner (b. 1944)
 field: Clinical psychology
 tagline: You can’t change other people, but you can change your part.
 who:
-  - Harriet Lerner, a clinical psychologist who spent many years at the Menninger Clinic, grounded her writing in Bowen family systems theory. Her books include *The Dance of Anger* (1985), *The Dance of Intimacy* (1989) and *Why Won’t You Apologize?* (2017).
+  - Harriet Lerner, a clinical psychologist who spent many years at the Menninger Clinic, grounded her writing in [Bowen](/library/murray-bowen/) family systems theory. Her books include *The Dance of Anger* (1985), *The Dance of Intimacy* (1989) and *Why Won’t You Apologize?* (2017).
   - Her core idea is that relationships are patterned dances, and trying to change the other person keeps the dance going. Changing your own steps, calmly, and holding steady when the other person pushes back, changes the pattern. She also describes over-functioning and under-functioning as roles that lock each other in.
 concepts:
   - term: The dance

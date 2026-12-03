@@ -10,7 +10,7 @@ field: Social cognitive neuroscience
 tagline: The moment you name it, you’re no longer only inside it.
 who:
   - Matthew Lieberman, one of the founders of social cognitive neuroscience, led the affect-labeling studies. In [“Putting Feelings Into Words” (2007)](https://doi.org/10.1111/j.1467-9280.2007.01916.x) his team found that naming an emotion lowers activity in the amygdala and engages a regulating area of the prefrontal cortex.
-  - That gave a brain basis to what therapists had long observed, and that Dan Siegel calls “name it to tame it.” His book *Social* (2013) argues that our need to connect is as basic as our need for food and shelter.
+  - That gave a brain basis to what therapists had long observed, and that Dan [Siegel](/library/daniel-siegel/) calls “name it to tame it.” His book *Social* (2013) argues that our need to connect is as basic as our need for food and shelter.
 concepts:
   - term: Affect labeling
     def: Naming a feeling reduces its grip.
@@ -42,5 +42,6 @@ related:
   - daniel-siegel
   - marc-brackett
   - marshall-rosenberg
+  - jeremy-bailenson
 heartLine: Naming a feeling is the first step out of it.
 ---

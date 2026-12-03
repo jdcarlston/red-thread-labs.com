@@ -45,5 +45,6 @@ related:
   - joseph-ledoux
   - eric-kandel
   - norman-doidge
+  - donald-hebb
 heartLine: You don’t have to fight the old story forever. You can update it.
 ---

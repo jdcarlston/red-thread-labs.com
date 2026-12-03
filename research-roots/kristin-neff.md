@@ -10,7 +10,7 @@ field: Psychology
 tagline: Treat yourself as you would a good friend.
 who:
   - "Kristin Neff, a psychologist at the University of Texas at Austin, [defined self-compassion](https://doi.org/10.1080/15298860309032) as three things: self-kindness instead of self-judgment, common humanity instead of isolation, and mindfulness instead of being swallowed by the feeling. She built the [Self-Compassion Scale](https://doi.org/10.1080/15298860309027) to measure it."
-  - With Christopher Germer she created the [Mindful Self-Compassion program](https://doi.org/10.1002/jclp.21923). Her research links self-compassion to resilience and lower anxiety and depression, without the comparison and fragility that can come with self-esteem.
+  - With [Christopher Germer](/library/christopher-germer/) she created the [Mindful Self-Compassion program](https://doi.org/10.1002/jclp.21923). Her research links self-compassion to resilience and lower anxiety and depression, without the comparison and fragility that can come with self-esteem.
 concepts:
   - term: Self-kindness
     def: Warmth instead of attack when you struggle or fail.
@@ -45,5 +45,6 @@ related:
   - brene-brown
   - june-tangney
   - marsha-linehan
+  - christopher-germer
 heartLine: The voice that helps you come back is a kind one.
 ---

@@ -10,7 +10,7 @@ field: Psychiatry · Family systems
 tagline: Stay yourself, and stay in contact.
 who:
   - "Murray Bowen, an American psychiatrist who worked at the Menninger Clinic, the National Institute of Mental Health and Georgetown, developed family systems theory: a family works as one emotional unit, and a person’s struggles make sense only inside it."
-  - His eight concepts include differentiation of self, triangles, emotional cutoff and the passing of patterns down the generations. Differentiation, staying emotionally connected while thinking and acting for yourself, is the center of it all. David Schnarch carried it into couple work and Harriet Lerner into popular writing.
+  - His eight concepts include differentiation of self, triangles, emotional cutoff and the passing of patterns down the generations. Differentiation, staying emotionally connected while thinking and acting for yourself, is the center of it all. [David Schnarch](/library/david-schnarch/) carried it into couple work and [Harriet Lerner](/library/harriet-lerner/) into popular writing.
 concepts:
   - term: Differentiation of self
     def: Holding your own position while staying in contact.
@@ -43,5 +43,6 @@ related:
   - david-schnarch
   - karl-pillemer
   - virginia-satir
+  - salvador-minuchin
 heartLine: You can stay connected and still be yourself.
 ---

@@ -9,7 +9,7 @@ people: June Price Tangney
 field: Clinical and social psychology
 tagline: Guilt says “I did.” Shame says “I am.”
 who:
-  - June Price Tangney, a psychologist at George Mason University, spent decades measuring the moral emotions. Building on Helen Block Lewis, she developed the Test of Self-Conscious Affect (TOSCA) and studied shame-proneness and guilt-proneness in children, adults, couples and people in jail.
+  - June Price Tangney, a psychologist at George Mason University, spent decades measuring the moral emotions. Building on [Helen Block Lewis](/library/helen-block-lewis/), she developed the Test of Self-Conscious Affect (TOSCA) and studied shame-proneness and guilt-proneness in children, adults, couples and people in jail.
   - "Her findings, summarized in [a 2007 review](https://doi.org/10.1146/annurev.psych.56.091103.070145), are consistent: guilt tends to lead to empathy, apology and repair, while shame tends to lead to hiding, denial, blaming others and anger. In [a long-term study of people in jail](https://doi.org/10.1177/0956797613508790), guilt-proneness predicted lower reoffending, and shame did not protect."
 concepts:
   - term: Self versus behavior

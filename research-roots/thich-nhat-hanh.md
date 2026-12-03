@@ -48,5 +48,6 @@ related:
   - default-mode-network
   - martin-buber
   - meister-eckhart
+  - john-odonohue
 heartLine: To love is to be there.
 ---

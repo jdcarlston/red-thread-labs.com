@@ -20,7 +20,7 @@ concepts:
     def: Delaying gratification, accepting responsibility, dedication to truth.
   - term: Stages of community
     def: Pseudocommunity, chaos, emptiness, then real community.
-context: "Peck’s definition of love, which bell hooks built on, is one of three converging definitions at the center of the labs, with hooks and Aquinas. His stages of community also describe what happens in a good group: politeness, then friction, then letting go, then real connection."
+context: "Peck’s definition of love, which [bell hooks](/library/bell-hooks/) built on, is one of three converging definitions at the center of the labs, with hooks and [Aquinas](/library/thomas-aquinas/). His stages of community also describe what happens in a good group: politeness, then friction, then letting go, then real connection."
 exercise:
   title: Extend yourself
   time: Over a week

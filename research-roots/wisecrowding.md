@@ -9,7 +9,7 @@ people: JD Carlston · original work
 field: Organizational methodology · Collective intelligence
 tagline: We can be one by embracing the power and individuality of many.
 who:
-  - Wisecrowding is JD Carlston’s original method for group decision-making, developed over her engineering leadership career. It draws on James Surowiecki’s *The Wisdom of Crowds* (2004), Scott Page’s work on [diverse problem solvers](https://doi.org/10.1073/pnas.0403723101) and the diversity prediction theorem, research on [collective intelligence](https://doi.org/10.1126/science.1193147), and ensemble methods from machine learning.
+  - Wisecrowding is JD Carlston’s original method for group decision-making, developed over her engineering leadership career. It draws on [James Surowiecki](/library/james-surowiecki/)’s *The Wisdom of Crowds* (2004), Scott Page’s work on [diverse problem solvers](https://doi.org/10.1073/pnas.0403723101) and the diversity prediction theorem, research on [collective intelligence](https://doi.org/10.1126/science.1193147), and ensemble methods from machine learning.
   - "The idea: a diverse group, under the right conditions, can be wiser than its most expert member. Those conditions are diversity of perspective, independent thinking before discussion, no single person dominating, and a fair way to combine views. Some of the underlying math, especially how far Page’s results generalize, is still debated."
 concepts:
   - term: Diversity prediction theorem
@@ -49,5 +49,6 @@ related:
   - brave-spaces
   - priya-parker
   - scott-page
+  - james-surowiecki
 heartLine: Build the crowd, then let it be wiser than any one of you.
 ---

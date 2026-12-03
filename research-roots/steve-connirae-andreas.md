@@ -9,7 +9,7 @@ people: Steve Andreas (1935–2018) & Connirae Andreas
 field: NLP · Change methods
 tagline: The loss stays true. The prison around it doesn’t have to.
 who:
-  - Steve Andreas founded Real People Press, edited Fritz Perls’s *Gestalt Therapy Verbatim*, and published NLP’s first popular books. With Connirae Andreas he founded NLP Comprehensive and refined NLP into careful, teachable change processes, described in *Heart of the Mind* (1989).
+  - Steve Andreas founded Real People Press, edited [Fritz Perls](/library/fritz-perls/)’s *Gestalt Therapy Verbatim*, and published NLP’s first popular books. With Connirae Andreas he founded NLP Comprehensive and refined NLP into careful, teachable change processes, described in *Heart of the Mind* (1989).
   - Their best-known work includes a process for resolving grief, so that a loss can be remembered with appreciation rather than only pain. Connirae went on to develop Core Transformation (1994) and later the Wholeness Work. These are practice-based methods; they haven’t been tested in controlled trials.
 concepts:
   - term: Grief resolution

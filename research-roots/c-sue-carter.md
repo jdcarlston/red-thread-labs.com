@@ -42,5 +42,6 @@ related:
   - young-insel
   - stan-tatkin
   - deb-dana
+  - stephen-porges
 heartLine: Closeness grows where the body feels safe.
 ---

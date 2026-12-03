@@ -45,5 +45,6 @@ related:
   - virginia-satir
   - bandler-grinder
   - peter-levine
+  - sigmund-freud
 heartLine: What you almost feel is not dangerous. It’s the door.
 ---

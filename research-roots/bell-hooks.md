@@ -11,7 +11,7 @@ tagline: Love is a practice, and most of us were never taught how.
 header: null
 who:
   - bell hooks (Gloria Jean Watkins, who spelled her pen name in lowercase by choice) was an author, professor and cultural critic whose work spanned feminism, race, class and love. She taught at several universities and was Distinguished Professor in Residence at Berea College.
-  - 'Her book *All About Love: New Visions* (2000) became one of the most widely read treatments of love as an ethical practice rather than a romantic feeling. Building on Fromm and Peck, she described love as a combination of care, affection, recognition, respect, commitment, trust and honest, open communication.'
+  - 'Her book *All About Love: New Visions* (2000) became one of the most widely read treatments of love as an ethical practice rather than a romantic feeling. Building on [Fromm](/library/erich-fromm/) and Peck, she described love as a combination of care, affection, recognition, respect, commitment, trust and honest, open communication.'
 concepts:
   - term: Love as action
     def: Love is something you do, not only something you feel.
@@ -21,7 +21,7 @@ concepts:
     def: Where there is abuse, there is not love.  Love doesn't hurt; if it hurts its not love.
   - term: A love ethic
     def: Love as a guiding principle for how we live together.
-context: 'hooks is one of three converging definitions of love at the center of the labs, with Peck and Aquinas. She also widens the frame: love as something communities and cultures practice, not just couples.'
+context: 'hooks is one of three converging definitions of love at the center of the labs, with Peck and [Aquinas](/library/thomas-aquinas/). She also widens the frame: love as something communities and cultures practice, not just couples.'
 exercise:
   title: A week of love as verbs
   time: A few minutes a day, for a week

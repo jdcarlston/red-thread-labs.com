@@ -43,5 +43,6 @@ related:
   - cybernetics
   - robert-dilts
   - bandler-grinder
+  - jay-haley
 heartLine: Look for the pattern that connects.
 ---

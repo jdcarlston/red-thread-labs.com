@@ -9,7 +9,7 @@ people: Deb Dana
 field: Clinical social work
 tagline: Safety is a state you can learn to find your way back to.
 who:
-  - "Deb Dana, a clinical social worker, turned Stephen Porges’s [polyvagal theory](https://doi.org/10.1016/j.biopsycho.2006.06.009) into a practical map in *The Polyvagal Theory in Therapy* (2018) and *Anchored* (2021). She teaches three states: safe and social, fight or flight, and shutdown, along with ways to notice which one you’re in and find a way back to connection."
+  - "Deb Dana, a clinical social worker, turned Stephen [Porges](/library/stephen-porges/)’s [polyvagal theory](https://doi.org/10.1016/j.biopsycho.2006.06.009) into a practical map in *The Polyvagal Theory in Therapy* (2018) and *Anchored* (2021). She teaches three states: safe and social, fight or flight, and shutdown, along with ways to notice which one you’re in and find a way back to connection."
   - "To be honest about the evidence: parts of the neuroscience behind polyvagal theory are [disputed by other researchers](https://doi.org/10.1016/j.biopsycho.2005.11.014). Dana’s three-state map is still widely used because it gives people plain words for what their body is doing."
 concepts:
   - term: Three states
@@ -47,5 +47,6 @@ sources:
 related:
   - bessel-van-der-kolk
   - peter-levine
+  - stephen-porges
 heartLine: Your body can learn the way back to safe.
 ---

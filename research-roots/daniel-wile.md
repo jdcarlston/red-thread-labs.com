@@ -10,7 +10,7 @@ field: Psychology · Couple therapy
 tagline: Underneath most fights is something you were afraid to say.
 who:
   - Daniel B. Wile, a psychologist, founded Collaborative Couple Therapy and wrote *After the Honeymoon* (1988) and *After the Fight* (1993). He argues that couples are always trying to have a conversation they can’t quite have, and fights break out when the feelings underneath go unsaid.
-  - "The work is to find that missing conversation and build a “platform,” a shared place from which both people can look at the fight together. Gottman often quotes him: choosing a partner means choosing a particular set of problems you’ll be working with for years."
+  - "The work is to find that missing conversation and build a “platform,” a shared place from which both people can look at the fight together. [Gottman](/library/john-gottman/) often quotes him: choosing a partner means choosing a particular set of problems you’ll be working with for years."
 concepts:
   - term: The missing conversation
     def: Fights stand in for what couldn’t be said.

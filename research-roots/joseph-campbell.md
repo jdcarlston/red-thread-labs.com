@@ -20,7 +20,7 @@ concepts:
     def: The hardest test, where the old self is challenged.
   - term: The return
     def: Coming home changed, with something to offer.
-context: Campbell’s map helps people see their own hard seasons as part of a shape, not a dead end. The labs use it alongside Maureen Murdock’s heroine’s journey, which adds the descent his version left out.
+context: Campbell’s map helps people see their own hard seasons as part of a shape, not a dead end. The labs use it alongside [Maureen Murdock](/library/maureen-murdock/)’s heroine’s journey, which adds the descent his version left out.
 exercise:
   title: Map a turning point
   time: About 25 minutes

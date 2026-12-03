@@ -43,5 +43,6 @@ related:
   - deb-dana
   - allan-schore
   - daniel-siegel
+  - gabor-mate
 heartLine: The body learns safety by feeling it, again and again.
 ---

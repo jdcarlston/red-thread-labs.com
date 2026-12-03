@@ -9,7 +9,7 @@ people: Robert Dilts (b. 1955)
 field: NLP · Coaching
 tagline: A change that didn’t hold may have been made at the wrong level.
 who:
-  - "Robert Dilts trained with Bandler and Grinder in the mid-1970s and became one of the most systematic thinkers in NLP. Building on Gregory Bateson’s levels of learning, he developed the neurological levels model: environment, behavior, capabilities, beliefs and values, identity, and purpose."
+  - "Robert Dilts trained with Bandler and Grinder in the mid-1970s and became one of the most systematic thinkers in NLP. Building on [Gregory Bateson](/library/gregory-bateson/)’s levels of learning, he developed the neurological levels model: environment, behavior, capabilities, beliefs and values, identity, and purpose."
   - His idea is that change made at a lower level often doesn’t reach a problem that lives higher up, while change at a higher level reorganizes everything below it. His books include *Changing Belief Systems with NLP* (1990) and *From Coach to Awakener* (2003). The levels are a practical model, not a tested theory.
 concepts:
   - term: The levels
@@ -45,5 +45,6 @@ related:
   - bandler-grinder
   - gregory-bateson
   - robert-dee-mcdonald
+  - steve-connirae-andreas
 heartLine: The work often goes deeper than the behavior.
 ---

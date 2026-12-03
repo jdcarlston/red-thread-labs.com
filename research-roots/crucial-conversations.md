@@ -22,7 +22,7 @@ concepts:
     def: “I don’t mean… I do mean…” to repair a misunderstanding.
   - term: Master your stories
     def: What you saw, the story you told about it, how you felt, what you did.
-context: "These tools translate well from the boardroom to the dinner table. In the labs we use the silence-or-violence check alongside Gottman’s Four Horsemen, and contrasting as a way out of defensiveness. Mastering your stories is the same lever we return to often: the story you tell yourself is where change can start."
+context: "These tools translate well from the boardroom to the dinner table. In the labs we use the silence-or-violence check alongside [Gottman](/library/john-gottman/)’s Four Horsemen, and contrasting as a way out of defensiveness. Mastering your stories is the same lever we return to often: the story you tell yourself is where change can start."
 exercise:
   title: Start with heart
   time: About 10 minutes, before a hard conversation

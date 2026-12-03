@@ -9,7 +9,7 @@ people: Betty Martin
 field: Consent, touch and somatic education
 tagline: Who is it for, and who is doing? Two questions that change every interaction.
 who:
-  - "Betty Martin is a former chiropractor, a somatic educator and the creator of the Wheel of Consent. Her book, *The Art of Receiving and Giving: The Wheel of Consent* (2019, with Robyn Dalzen), lays out the model she developed through years of teaching touch and consent workshops."
+  - "Betty Martin is a former chiropractor, a somatic educator and the creator of the Wheel of Consent. Her book, *The Art of Receiving and Giving: The Wheel of Consent* (2019, with [Robyn Dalzen](https://robyndalzen.com/)), lays out the model she developed through years of teaching touch and consent workshops."
   - "Her method grew from a simple practice, the 3-Minute Game, in which two people take turns asking “How do you want me to touch you?” and “How do you want to touch me?” She noticed that people found one of the two questions much harder than the other, and built the Wheel to explain why."
 concepts:
   - term: Two factors

@@ -10,7 +10,7 @@ field: Psychiatry · Clinical hypnosis
 tagline: Nothing you bring into the room is the wrong thing. It is the material.
 who:
   - Milton Erickson, an American psychiatrist, reshaped clinical hypnosis into a conversational, permissive art. Paralyzed by polio as a teenager, he rebuilt movement partly by recalling his body’s own memory of moving, an early lesson in the resources already inside a person.
-  - His therapy was brief, indirect and tailored. He used whatever a client brought, their language, beliefs and even resistance, as material for change. Jay Haley’s *Uncommon Therapy* (1973) made him widely known, and Bandler and Grinder modeled his language patterns as one of NLP’s main sources.
+  - His therapy was brief, indirect and tailored. He used whatever a client brought, their language, beliefs and even resistance, as material for change. [Jay Haley](/library/jay-haley/)’s *Uncommon Therapy* (1973) made him widely known, and Bandler and Grinder modeled his language patterns as one of NLP’s main sources.
 concepts:
   - term: Utilization
     def: Whatever a person brings, symptom, story or resistance, is something to work with.
@@ -42,5 +42,6 @@ related:
   - bandler-grinder
   - virginia-satir
   - fritz-perls
+  - jay-haley
 heartLine: The resources are already in you.
 ---

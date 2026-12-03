@@ -13,7 +13,7 @@ field: Original practice · Emotional skill
 tagline: A feeling you can describe on ten scales is a feeling you can stay with.
 who:
   - "The Sphere of Emotions is JD Carlston’s instrument for reading a feeling closely enough to work with it. It’s the companion to the [Sphere of Somata](/library/sphere-of-somata/). The Sphere of Somata maps the sensations in the body. The Sphere of Emotions reads what those sensations add up to, because an emotion, in this work, is somata with a story attached."
-  - "It has ten somas, the dimensions any feeling can be read on. Each soma comes with the question that finds it, and its somata are the readings along its scale, seventy-five in all. It’s built from the modality characteristics of the Destination Method. The move isn’t to name the feeling and file it away. It’s to describe it precisely enough that you can stay with it, and then choose."
+  - "It has ten somas, the dimensions any feeling can be read on. Each soma comes with the question that finds it, and its somata are the readings along its scale, seventy-five in all. It’s built from the modality characteristics of the [Destination Method](/library/robert-dee-mcdonald/). The move isn’t to name the feeling and file it away. It’s to describe it precisely enough that you can stay with it, and then choose."
 concepts:
   - term: Soma and somata
     def: A soma is one dimension of a feeling, like intensity or location. Its somata are the readings along that scale.

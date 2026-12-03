@@ -20,7 +20,7 @@ concepts:
     def: Seeing both people at once from a calm, caring distance.
   - term: Capacity, not trick
     def: Each position deepens with practice and maturity.
-context: "The idea that these positions are capacities that grow, not just techniques, came to JD through Dr. McDonald’s teaching, and she built the nine-rotation curriculum around developing them. It’s why the labs are a series: you can’t fully stand in someone else’s shoes until you have solid ground of your own to return to."
+context: "The idea that these positions are capacities that grow, not just techniques, came to JD through [Dr. McDonald](/library/robert-dee-mcdonald/)’s teaching, and she built the nine-rotation curriculum around developing them. It’s why the labs are a series: you can’t fully stand in someone else’s shoes until you have solid ground of your own to return to."
 exercise:
   title: The fly on the wall
   time: About 15 minutes
