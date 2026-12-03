@@ -4,11 +4,15 @@
 module.exports = {
   name: "Red Thread Labs",
   url: "https://www.red-thread-labs.com",
+  // Visitor counting with Cloudflare Web Analytics (free, no cookies, so no cookie banner).
+  // In Cloudflare: Analytics & Logs → Web Analytics → Add a site, enter this site's domain, copy the
+  // token from the snippet it shows, and paste it here between the quotes.
+  analytics: { cloudflareToken: "" },
 
   // Search engines and AI tools (robots.txt, sitemap.xml, llms.txt and the structured data in each page).
   // allowAITraining: true lets AI companies use the site's writing to train their models, as well as
   // to read and cite it in answers. Set it to false to stay in AI answers but out of training.
-  allowAITraining: true,
+  allowAITraining: false,
   // The picture shown when a page is shared (messages, social posts, search results), unless the page
   // has its own ogImage: or header photo. A media path, like the header photos.
   shareImage: "img/share-red-thread-labs.jpg", // the 1200x630 card: logo, name, tagline
