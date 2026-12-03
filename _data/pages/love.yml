@@ -1,17 +1,17 @@
 # The Love Lab page (/love/). Edit in /admin under Pages → The Love Lab, or here.
 # Text uses Markdown: *italic*, **bold**, [link text](https://...). <br> starts a new line.
 title: The Love Lab
-ogTitle: The Love Lab · Next lab in January
-description: The next Love Lab is in January in Salt Lake City. An interactive evening for creating loving connection + healthier relationships, with dinner included. Join the list to get the date first and first pick of seats.
+ogTitle: "The Love Lab: Seen + Heard · Mid-January in Draper"
+description: "The next Love Lab, Seen + Heard, is in mid-January in Draper. An interactive evening for practicing how to listen, be heard and stay steady with each other, with dinner included. Join the list to get the date first and first pick of seats."
 heading: The Love Lab
 # The full-height photo at the top.
 hero:
   image: img/love-lab-candles.jpg
   position: 50% 60%
-  kicker: Red Thread Labs presents
+  kicker: "Red Thread Labs presents · Seen + Heard"
   tagline: An interactive experience for creating loving connection<br>+ healthier relationships
-  date: January
-  place: Salt Lake City
+  date: Mid-January
+  place: Draper
   cta: Join the list
   note: The list hears the date first and gets first pick of seats<br>Dinner included · Intimate by design
 rows:
@@ -21,8 +21,8 @@ rows:
       - bare: true
         type: facts
         items:
-          - {label: When, value: January, note: Date goes to the list first}
-          - {label: Where, value: Salt Lake City, note: Address sent with your confirmation}
+          - {label: When, value: Mid-January, note: Date goes to the list first}
+          - {label: Where, value: Draper, note: Address sent with your confirmation}
           - {label: Seats, value: Limited, note: Intimate by design}
           - {label: Dinner, value: Included, note: Every dietary need covered}
         buttons:
@@ -34,6 +34,12 @@ rows:
         label: Single or partnered
         statement: The way you give, receive and experience love is shaped by *habits you may not even realize* you’re carrying.
         rule: true
+      - type: text
+        label: "January theme"
+        heading: Seen + Heard
+        lede: "Most of us were never taught how to really listen, or how to stay steady when someone else's feelings run hot. This lab is about both: being heard, and hearing the person in front of you."
+        paragraphs:
+          - More time for exercises, a little breathwork, and practice with real people.
       - type: text
         label: The evening
         heading: The Love Lab
@@ -68,10 +74,10 @@ rows:
     blocks:
       - bare: true
         type: signup
-        label: Next lab · January
+        label: "Next lab · Seen + Heard · Mid-January"
         heading: Join the list
         paragraphs:
-          - Be the first to hear the January date and get first pick of seats. You’ll also get Practice Lab updates and new writing from JD.
+          - Be the first to hear the date for Seen + Heard and get first pick of seats. You’ll also get Practice Lab updates and new writing from JD.
         signupSource: Love Lab January list
         button: Join the list →
         names: true
@@ -109,8 +115,8 @@ rows:
       - bare: true
         type: bigdate
         label: Next lab
-        big: January
-        place: Salt Lake City
+        big: Mid-January
+        place: Draper
         buttons:
           - {text: Join the list, link: "#join", style: primary}
         note: Hear the date first · Dinner included

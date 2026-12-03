@@ -22,6 +22,21 @@
 
 # The Love Lab event page moved to /love. Keep the old address (and any old
 # QR codes or shared links) working.
+# red-thread-lab.com (no "s") is ours too. Send it, and its www, to the real site, keeping the
+# rest of the address (red-thread-lab.com/love/ goes to www.red-thread-labs.com/love/).
+# These only work once both names are added as domain aliases in Netlify (Domain management).
+[[redirects]]
+  from = "https://red-thread-lab.com/*"
+  to = "https://www.red-thread-labs.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.red-thread-lab.com/*"
+  to = "https://www.red-thread-labs.com/:splat"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/cherished-and-chosen.html"
   to = "/love/"
